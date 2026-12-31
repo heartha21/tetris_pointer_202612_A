@@ -26,46 +26,37 @@ char color_array[block_number_counting] = { 4,9,2,5 };
 //int prev_ghost_y = 0;
 
 //--------------------------------
-struct ghost_variable
+typedef struct 
 {
     int prev_x;
     int prev_rotate;
     int prev_ghost_y;
-};
+} ghost_variable_t;
 
-struct ghost_variable ghost_var;
+ghost_variable_t ghost_var;
+
 //--------------------------------
 typedef struct
 {
     int x;
     int y;
-} position_x_y;
-
-position_x_y pos_x_y;
-//--------------------------------
-typedef struct
-{
     int count;
     int rotate;
     int which_block;
     int total_score;
     int preview_block_num;
     int overlap_check_for_ghost;
-}block_variable;
+} block_variable_t;
 
-block_variable block_var;
+block_variable_t block_var;
 //--------------------------------
 typedef struct
 {
-    struct ghost_variable* ghost_var_p;
-    position_x_y* pos_x_y_p;
-    block_variable* block_var_p;
+    ghost_variable_t* ghost_var_p;
+    block_variable_t* block_var_p;
+}global_variable_t;
 
-    char a;
-}global_variable;
-
-global_variable global_var;
-global_variable* global_var_p;
+global_variable_t global_var;
 //--------------------------------
 
 
