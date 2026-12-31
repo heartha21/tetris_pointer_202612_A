@@ -478,7 +478,7 @@ void main()
     init_func();
 
     //pointer_func();
-    //pointer_func_1();
+    pointer_func_1();
 
     //------------------------------
     make_background();
